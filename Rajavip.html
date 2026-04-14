@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAJA GAMES</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0b0b0b;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    max-width:420px;
+    margin:auto;
+    padding:20px;
+}
+
+.title{
+    font-size:32px;
+    color:#ffd700;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+.card{
+    background:#111;
+    border-radius:15px;
+    padding:15px;
+    margin-top:15px;
+    box-shadow:0 0 20px #ffd70040;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.subtitle{
+    margin-top:15px;
+    font-size:18px;
+}
+
+.timer{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.btn{
+    display:block;
+    margin:12px 0;
+    padding:15px;
+    border-radius:10px;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.btn-telegram{
+    background:#ffd700;
+    color:black;
+}
+
+.btn-register{
+    border:2px solid #ffd700;
+    color:#ffd700;
+}
+
+.features{
+    text-align:left;
+    margin-top:15px;
+    font-size:15px;
+}
+
+.features p{
+    margin:6px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="title">🔥 RAJA GAMES VIP</div>
+
+<div class="card">
+
+<img src="https://img.sanishtech.com/u/860698d99cc5771f3b1d5377f6c12079.png" alt="1000697554" width="1024" height="1024" loading="lazy" style="max-width:100%;height:auto;"alt="trading">
+
+<div class="subtitle">KERALA'S BEST VIP color TRADING channel</div>
+
+<div class="timer">OFFER ENDS IN: <span id="countdown">10:00</span></div>
+
+<!-- JOIN BUTTON -->
+<a class="btn btn-telegram" href="https://t.me/+KHFcC0C6gwA1N2Q1">
+JOIN VIP TELEGRAM NOW
+</a>
+
+<!-- REGISTER BUTTON -->
+<a class="btn btn-register" href="https://t.me/+KHFcC0C6gwA1N2Q1">
+REGISTER NOW
+</a>
+
+<div class="features">
+<p>✔ 489+ Successful Members 🔥</p>
+<p>✔ Daily High Accuracy Signals 📈</p>
+<p>✔ Premium VIP Strategy 💎</p>
+<p>✔ Personal Support & Guidance 🤝</p>
+<p>✔ number shots and special tricks 🤝</p>
+</div>
+
+</div>
+</div>
+
+<script>
+let time = 600;
+let countdown = document.getElementById("countdown");
+
+setInterval(()=>{
+    let minutes = Math.floor(time/60);
+    let seconds = time % 60;
+
+    countdown.innerHTML =
+        minutes + ":" + (seconds<10 ? "0"+seconds : seconds);
+
+    if(time>0) time--;
+},1000);
+</script>
+
+</body>
+</html>
